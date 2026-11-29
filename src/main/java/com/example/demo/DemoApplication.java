@@ -13,7 +13,7 @@ public class DemoApplication {
 	{
 		ApplicationContext context= SpringApplication.run(DemoApplication.class, args);
 		System.out.println("Application is working");
-		System.out.println("We are also pushing in git local");
+		System.out.println("We are also pushing in git hub");
 
 
 
