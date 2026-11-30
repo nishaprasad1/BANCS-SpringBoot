@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import LogoutButton from "../components/LogoutButton";
 
 function Dashboard() {
 
@@ -31,6 +32,9 @@ function Dashboard() {
                             Order Management
                         </button>
                     </Link>
+
+                    
+                    <LogoutButton />
 
                 </div>
 
