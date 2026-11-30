@@ -28,7 +28,7 @@ public class OrderService {
     @Autowired
     private OrderRepo orderRepo;
 
-    @Transactional(readOnly = true)
+    @Transactional
     public OrderResponse enterorder(OrderRequest orderRequest) {
 
         Order order = new Order();
